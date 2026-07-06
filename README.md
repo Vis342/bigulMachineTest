@@ -46,8 +46,7 @@ Base URL: `/api/v1`
 ### Admin
 - `GET /api/v1/admin/orders`
 
-### Health
-- `GET /health`
+
 
 ## Folder Structure
 
